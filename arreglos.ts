@@ -1,2 +1,2 @@
-const notas: number[] = [3, 4.5, 3.5];
-const lenguajes: string[] = ["Español", "Ingles", 1]
+const notas: number[] = [1, 7.8, 9.7];
+const lenguajes: string[] = ["Español", "Ingles", 2]
